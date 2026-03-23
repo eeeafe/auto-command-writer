@@ -93,7 +93,7 @@ A: Free and Premium support 1 account. Ultra supports unlimited accounts.
 
 ## 📞 Support
 
-- **Discord:** [Join Server](https://discord.gg/owoauto)
+- **Discord:** [Join Server](https://discord.gg/2z32UGYQyR)
 - **Issues:** Open an issue on this repo
 
 ---
@@ -201,7 +201,7 @@ C: Free ve Premium 1 hesap destekler. Ultra sınırsız hesap destekler.
 
 ## 📞 Destek
 
-- **Discord:** [Sunucuya Katıl](https://discord.gg/owoauto)
+- **Discord:** [Sunucuya Katıl](https://discord.gg/2z32UGYQyR)
 - **Sorunlar:** Bu repoda issue açın
 
 ---
